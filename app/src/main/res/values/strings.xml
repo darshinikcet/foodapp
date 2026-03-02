@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">foodapp</string>
+    <string-array name="city">
+        <item>Chennai</item>
+        <item>Madurai</item>
+        <item>Coimbatore</item>
+    </string-array>
+
+</resources>

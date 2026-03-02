@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="customerTextColor">#0A3D62</color>
+    <color name="bgColor">#E3F2FD</color>        <!-- Light blue background -->
+        <color name="buttonColor">#2196F3</color>    <!-- Blue button -->
+        <color name="buttonText">#FFFFFF</color>     <!-- White text -->
+        <color name="titleColor">#0D47A1</color>     <!-- Dark blue title -->
+
+</resources>

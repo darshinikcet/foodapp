@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/bgColor"
+    >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Food Menu App"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:background="@color/bgColor"
+
+        android:layout_gravity="center"/>
+
+    <EditText
+        android:id="@+id/customerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Customer Name"
+        android:textColor="@color/customerTextColor"
+        android:textSize="32sp"
+        android:textColorHint="#888888"/>
+
+    <CheckBox
+        android:id="@+id/pizza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pizza - ₹200"/>
+
+    <CheckBox
+        android:id="@+id/burger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Burger - ₹120"/>
+
+    <CheckBox
+        android:id="@+id/dosa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dosa - ₹80"/>
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/dineIn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dine In"/>
+
+        <RadioButton
+            android:id="@+id/takeAway"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Take Away"/>
+    </RadioGroup>
+
+    <ToggleButton
+        android:id="@+id/toggleExtra"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOn="Extra Cheese"
+        android:textOff="No Extra"/>
+
+    <Button
+        android:id="@+id/orderBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Place Order"
+        android:backgroundTint="@color/buttonColor"
+        android:textColor="@color/buttonText"/>
+
+</LinearLayout>
+
+
+
